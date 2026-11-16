@@ -13,3 +13,4 @@ C:\Users\Rahma\source\repos\Level01CSharpfundmantals\CSharpLevel01\CSharpLevel01
 C:\Users\Rahma\source\repos\Level01CSharpfundmantals\CSharpLevel01\CSharpLevel01\Sprint1.Tasks\obj\Debug\net10.0\Sprint1_Tasks.genruntimeconfig.cache
 C:\Users\Rahma\source\repos\Level01CSharpfundmantals\CSharpLevel01\CSharpLevel01\Sprint1.Tasks\obj\Debug\net10.0\ref\Sprint1_Tasks.dll
 C:\Users\Rahma\source\repos\Level01CSharpfundmantals\CSharpLevel01\CSharpLevel01\Sprint1.Tasks\obj\Debug\net10.0\Sprint1_.579109D5.Up2Date
+C:\Users\Rahma\source\repos\Level01CSharpfundmantals\CSharpLevel01\CSharpLevel01\Sprint1.Tasks\obj\Debug\net10.0\Sprint1_Tasks.sourcelink.json

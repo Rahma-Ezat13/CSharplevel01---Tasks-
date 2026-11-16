@@ -101,41 +101,46 @@ namespace Sprint1_Tasks.Topic2_Data_Types
             #endregion
 
 
-            //Q4  Read two numbers and an operator (+, -, *, x, or /), then display the result.
+            //Q4  Read two numbers and an operator (+, -, *, x, or /), then display the result.            //!
             #region Q4 
 
-                        Console.WriteLine("--Q4---------------------");
-            Console.WriteLine("Enter first number : ");
-            String num1 = Console.ReadLine();
-            double num1D = double.Parse(num1);
+            Console.WriteLine("--Q4---------------------");
 
-           Console.WriteLine("Enter second number : ");
-            String num2 = Console.ReadLine();
-            double num2D = double.Parse(num2);
+            Console.WriteLine("Enter first number:");
+            double num1D = double.Parse(Console.ReadLine());
 
-            Console.WriteLine("Enter operator : ");
-            string O = Console.ReadLine();
+            Console.WriteLine("Enter second number:");
+            double num2D = double.Parse(Console.ReadLine());
 
+            Console.WriteLine("Enter operator:");
+            char O = Convert.ToChar(Console.ReadLine());             //!
 
-            if (O == "+")
+            if (O == '+')
             {
                 Console.WriteLine($"Result = {num1D + num2D}");
             }
-            else if (O == "-")
+            else if (O == '-')
             {
-                Console.WriteLine($"Result  = {num1D - num2D}");
+                Console.WriteLine($"Result = {num1D - num2D}");
             }
-            else if (O == "*")
+            else if (O == '*')
             {
-                Console.WriteLine($"Result  ={num1D * num2D} ");
+                Console.WriteLine($"Result = {num1D * num2D}");
             }
-            else if (O == "/")
-            {
-                Console.WriteLine($"Result  = {num1D / num2D}");
+            else if (O == '/')
+            { 
+                if (num2D != 0)                                    //!
+                {
+                    Console.WriteLine($"Result = {num1D / num2D}");
+                }
+                else
+                {
+                    Console.WriteLine("Cannot divide by zero");
+                }
             }
             else
             {
-                Console.WriteLine("your enter is incorrect ");
+                Console.WriteLine("Your operator is incorrect");
             }
 
             Console.WriteLine("\n");
@@ -145,13 +150,12 @@ namespace Sprint1_Tasks.Topic2_Data_Types
             //Q5  Read a circle radius and calculate its perimeter and area.
             #region Q5 
 
-                        Console.WriteLine("--Q5------------------");
+            Console.WriteLine("--Q5------------------");
 
             Console.WriteLine("To calculate perimeter and area for circle");
             Console.WriteLine("Enter number for circle radius :");
 
-            string radius = Console.ReadLine();
-            double radiusD = double.Parse(radius);
+            double radiusD = Convert.ToDouble(Console.ReadLine());
 
             Console.WriteLine($"the perimeter = {2 * (22.5 / 7) * radiusD}");
             Console.WriteLine($"the area = {(22.5/7)*radiusD*radiusD}");
@@ -236,7 +240,7 @@ namespace Sprint1_Tasks.Topic2_Data_Types
             #endregion
 
 
-            //Q9  Read a character and classify it as a vowel, digit, or other symbol.
+            //Q9  Read a character and classify it as a vowel, digit, or other symbol.                     //!
             #region Q9 
 
                   Console.WriteLine("--Q9----------------");
@@ -251,9 +255,9 @@ namespace Sprint1_Tasks.Topic2_Data_Types
                 Console.WriteLine("this character is a Vowel ");
             }
 
-            else if (character <= 9 && character >= 0)
+            else if (char.IsDigit(character))               // is this character is digit                 //!          
             {
-                Console.WriteLine("this character is a Digit ");
+                Console.WriteLine("This character is a Digit");
             }
 
             else

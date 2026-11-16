@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Sprint1_Tasks")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a0c16bcf9dd09a2e9e7b2870c95253767dd674ea")]
 [assembly: System.Reflection.AssemblyProductAttribute("Sprint1_Tasks")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Sprint1_Tasks")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

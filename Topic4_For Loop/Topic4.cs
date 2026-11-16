@@ -126,6 +126,128 @@ namespace Sprint1_Tasks.Topic4_For_Loop
 
 
 
+            //Continue solving the tasks       
+
+            Console.WriteLine("---------------------------Continue solving the tasks--------------------------");
+            Console.WriteLine("\n");
+
+
+            //Q6 Display the multiplication table of a supplied integer.
+            #region Q6 
+
+            Console.WriteLine("--Q6---------------");
+
+            Console.WriteLine("Enter a number :");
+            int X = Convert.ToInt32(Console.ReadLine());
+
+            for (int i = 1; i <= 10; i++)
+            {
+                Console.WriteLine($"{X}*{i} = {X*i}");
+            }
+
+            Console.WriteLine("\n");
+
+            #endregion
+
+
+            //Q7 Display multiplication tables from 1 through n vertically.                     // ***
+            #region Q7 
+
+                        Console.WriteLine("--Q7-------------");
+
+            Console.WriteLine("Enter n:");
+            int intn = Convert.ToInt32(Console.ReadLine());
+
+            for (int i = 1; i <= intn; i++)                                  // i       //1 until n 
+            {
+                Console.WriteLine($"Table of  {i}");
+
+                for (int j = 1; j <= 10; j++)                               // j       // 1 to 10 
+                {
+                    Console.WriteLine($"{ i } x { j } =  { i * j} ");
+                }
+
+                Console.WriteLine();
+            }
+
+            Console.WriteLine("\n");
+
+            #endregion
+
+
+            //Q8 Display the first n odd natural numbers and their sum.                         // ***
+            #region Q8 
+
+                              Console.WriteLine("--Q8------------");
+
+            Console.WriteLine("Enter n:");
+            int N = Convert.ToInt32(Console.ReadLine());
+
+            int sumnumber = 0;
+            int odd = 1;
+
+            for (int i = 1; i <= N; i++)
+            {
+                Console.WriteLine($"{odd}");
+
+                sumnumber += odd;
+
+                odd += 2;
+            }
+
+            Console.WriteLine($" Sum = {sumnumber} ");
+
+
+            Console.WriteLine("\n");
+
+            #endregion
+
+
+            //Q9 Print a right-angle triangle made of asterisks.                         
+            #region Q9
+
+            Console.WriteLine("--Q9-----------");
+
+            Console.WriteLine("Enter number :");
+            int R = Convert.ToInt32(Console.ReadLine());
+
+            for (int i = 1; i <= R; i++)                           //i   lines number 
+            {
+                for (int j = 1; j <= i; j++)                      // j   *number 
+                {
+                    Console.Write(" * ");
+                }
+
+                Console.WriteLine();
+            }
+
+            Console.WriteLine("\n");
+
+            #endregion
+
+
+            //Q10 Print a right-angle triangle whose rows contain 1, 12, 123, and so on.
+            #region Q10
+
+            Console.WriteLine("--Q10-------------");
+
+            Console.WriteLine("Enter number of :");
+            int d = Convert.ToInt32(Console.ReadLine());
+
+            for (int i = 1; i <= d; i++)
+            {
+                for (int j = 1; j <= i; j++)
+                {
+                    Console.Write(j);
+                }
+
+                Console.WriteLine();
+            }
+
+            Console.WriteLine("\n");
+
+            #endregion
+
 
 
 

@@ -33,33 +33,33 @@ namespace Sprint1_Tasks.Topic1_C_BasicDeclarations
             #endregion
 
 
-            //Q3 Calculate and display the quotient of two numbers. 
+            //Q3 Calculate and display the quotient of two numbers.                                         //!
             #region Q3
 
                       Console.WriteLine("--Q3----------------------");
 
-            float R = 5;
-            float v = 2;
+            double R = 5;
+            double v = 2;
             Console.WriteLine($"(5/2)={R / v}");
             Console.WriteLine("\n");
 
             #endregion
 
 
-            //Q4 [number 11 in file] Print Age Message Read an age and include it in a short message.
+            //Q4 [number 11 in file] Print Age Message Read an age and include it in a short message.       //!
             #region Q4 
 
                         Console.WriteLine("--Q4----------------");
 
             Console.WriteLine("Enter your age :");
-            string age = Console.ReadLine();
+            int age =Convert.ToInt32(Console.ReadLine());
             Console.WriteLine($"you're {age} years old ");
             Console.WriteLine("\n"); 
 
             #endregion
 
 
-            //Q5 Exchange the values of two numbers and show the values after swapping.
+            //Q5 Exchange the values of two numbers and show the values after swapping.                     //!
             #region Q5
 
             Console.WriteLine("--Q5----------------");
@@ -69,32 +69,27 @@ namespace Sprint1_Tasks.Topic1_C_BasicDeclarations
             Console.WriteLine($"firstnumber={firstnumber}, secondnumber={secondnumber} ");
 
             Console.WriteLine("after Swapping : ");
-            firstnumber = 10;
-            secondnumber = 20;
-            Console.WriteLine($"firstnumber={firstnumber}, secondnumber={secondnumber}");
+            Console.WriteLine($"firstnumber={secondnumber}, secondnumber={firstnumber}");
             Console.WriteLine("\n");
 
             #endregion
 
 
-            //Q6 Accept three numbers and print their product. 
+            //Q6 Accept three numbers and print their product.                                              //!
             #region Q6 
 
                               Console.WriteLine("--Q6-----------------");
 
             Console.WriteLine("Enter first number : ");
-            string number1 = Console.ReadLine();
-            int intnumber1 = int.Parse(number1);
+            int number1 = Convert.ToInt32(Console.ReadLine());
 
             Console.WriteLine("Enter second number : ");
-            string number2 = Console.ReadLine();
-            int intnumber2 = int.Parse(number2);
+            int number2 = Convert.ToInt32(Console.ReadLine());
 
             Console.WriteLine("Enter third number : ");
-            string number3 = Console.ReadLine();
-            int intnumber3 = int.Parse(number3);
+            int number3 = Convert.ToInt32(Console.ReadLine());
 
-            Console.WriteLine($"the product of those numbers = {intnumber1 * intnumber2 * intnumber3}");
+            Console.WriteLine($"the product of those numbers = {number1 * number2 * number3}");
 
             Console.WriteLine("\n");
 
