@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Level01_Tasks/1.0.0": {
+        "runtime": {
+          "Level01_Tasks.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Level01_Tasks/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

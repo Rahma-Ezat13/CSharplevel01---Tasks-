@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Sprint1_Tasks.Topic4_For_Loop
+namespace Level01_Tasks.Topic4_For_Loop
 {
     internal class Topic4
     {

@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Rahma\\source\\repos\\Level01CSharpfundmantals\\CSharpLevel01\\CSharpLevel01\\Sprint1.Tasks\\Sprint1_Tasks.csproj",
-      "projectName": "Sprint1_Tasks",
-      "projectPath": "C:\\Users\\Rahma\\source\\repos\\Level01CSharpfundmantals\\CSharpLevel01\\CSharpLevel01\\Sprint1.Tasks\\Sprint1_Tasks.csproj",
+      "projectUniqueName": "D:\\CSharplevel01---Tasks-\\Level01_Tasks.csproj",
+      "projectName": "Level01_Tasks",
+      "projectPath": "D:\\CSharplevel01---Tasks-\\Level01_Tasks.csproj",
       "packagesPath": "C:\\Users\\Rahma\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Rahma\\source\\repos\\Level01CSharpfundmantals\\CSharpLevel01\\CSharpLevel01\\Sprint1.Tasks\\obj\\",
+      "outputPath": "D:\\CSharplevel01---Tasks-\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

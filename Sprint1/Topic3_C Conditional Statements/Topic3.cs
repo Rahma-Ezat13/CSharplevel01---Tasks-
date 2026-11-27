@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Sprint1_Tasks.Topic3_C_Conditional_Statements
+namespace Level01_Tasks.Topic3_C_Conditional_Statements
 {
     internal class Topic3
     {

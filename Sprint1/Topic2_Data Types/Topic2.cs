@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Security.Cryptography;
 using System.Text;
 
-namespace Sprint1_Tasks.Topic2_Data_Types
+namespace Level01_Tasks.Topic2_Data_Types
 {
     internal class Topic2
     {

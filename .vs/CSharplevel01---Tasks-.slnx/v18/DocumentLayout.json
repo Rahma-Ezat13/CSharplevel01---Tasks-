@@ -1,0 +1,124 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CSharplevel01---Tasks-\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CSharplevel01---Tasks-\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CSharplevel01---Tasks-\\Sprint2\\File1_Function Exercises\\File1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Sprint2\\File1_Function Exercises\\File1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CSharplevel01---Tasks-\\Sprint2\\File2_Exception Handling Exercises\\File2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Sprint2\\File2_Exception Handling Exercises\\File2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CSharplevel01---Tasks-\\Sprint2\\File3_Basic Exercises\\File3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Sprint2\\File3_Basic Exercises\\File3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CSharplevel01---Tasks-\\Sprint2\\File4_Array Exercises\\File4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Sprint2\\File4_Array Exercises\\File4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CSharplevel01---Tasks-\\Level01_Tasks.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Level01_Tasks.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CSharplevel01---Tasks-\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\CSharplevel01---Tasks-\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T13:16:05.762Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Level01_Tasks.csproj",
+              "DocumentMoniker": "D:\\CSharplevel01---Tasks-\\Level01_Tasks.csproj",
+              "RelativeDocumentMoniker": "Level01_Tasks.csproj",
+              "ToolTip": "D:\\CSharplevel01---Tasks-\\Level01_Tasks.csproj",
+              "RelativeToolTip": "Level01_Tasks.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-27T13:23:23.8Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "File4.cs",
+              "DocumentMoniker": "D:\\CSharplevel01---Tasks-\\Sprint2\\File4_Array Exercises\\File4.cs",
+              "RelativeDocumentMoniker": "Sprint2\\File4_Array Exercises\\File4.cs",
+              "ToolTip": "D:\\CSharplevel01---Tasks-\\Sprint2\\File4_Array Exercises\\File4.cs",
+              "RelativeToolTip": "Sprint2\\File4_Array Exercises\\File4.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T15:28:31.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "File3.cs",
+              "DocumentMoniker": "D:\\CSharplevel01---Tasks-\\Sprint2\\File3_Basic Exercises\\File3.cs",
+              "RelativeDocumentMoniker": "Sprint2\\File3_Basic Exercises\\File3.cs",
+              "ToolTip": "D:\\CSharplevel01---Tasks-\\Sprint2\\File3_Basic Exercises\\File3.cs",
+              "RelativeToolTip": "Sprint2\\File3_Basic Exercises\\File3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T15:28:27.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "File2.cs",
+              "DocumentMoniker": "D:\\CSharplevel01---Tasks-\\Sprint2\\File2_Exception Handling Exercises\\File2.cs",
+              "RelativeDocumentMoniker": "Sprint2\\File2_Exception Handling Exercises\\File2.cs",
+              "ToolTip": "D:\\CSharplevel01---Tasks-\\Sprint2\\File2_Exception Handling Exercises\\File2.cs",
+              "RelativeToolTip": "Sprint2\\File2_Exception Handling Exercises\\File2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T15:28:25.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "File1.cs",
+              "DocumentMoniker": "D:\\CSharplevel01---Tasks-\\Sprint2\\File1_Function Exercises\\File1.cs",
+              "RelativeDocumentMoniker": "Sprint2\\File1_Function Exercises\\File1.cs",
+              "ToolTip": "D:\\CSharplevel01---Tasks-\\Sprint2\\File1_Function Exercises\\File1.cs",
+              "RelativeToolTip": "Sprint2\\File1_Function Exercises\\File1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T15:28:20.876Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

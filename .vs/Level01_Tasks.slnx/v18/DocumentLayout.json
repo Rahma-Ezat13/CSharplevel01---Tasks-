@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CSharplevel01---Tasks-\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{02562DDD-8706-3232-57C5-D70FCAA8D498}|Level01_Tasks.csproj|d:\\csharplevel01---tasks-\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02562DDD-8706-3232-57C5-D70FCAA8D498}|Level01_Tasks.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02562DDD-8706-3232-57C5-D70FCAA8D498}|Level01_Tasks.csproj|d:\\csharplevel01---tasks-\\level01_tasks.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{02562DDD-8706-3232-57C5-D70FCAA8D498}|Level01_Tasks.csproj|solutionrelative:level01_tasks.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Level01_Tasks",
+              "DocumentMoniker": "D:\\CSharplevel01---Tasks-\\Level01_Tasks.csproj",
+              "RelativeDocumentMoniker": "Level01_Tasks.csproj",
+              "ToolTip": "D:\\CSharplevel01---Tasks-\\Level01_Tasks.csproj",
+              "RelativeToolTip": "Level01_Tasks.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-27T20:32:06.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CSharplevel01---Tasks-\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\CSharplevel01---Tasks-\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAgwBUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T20:32:00.759Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

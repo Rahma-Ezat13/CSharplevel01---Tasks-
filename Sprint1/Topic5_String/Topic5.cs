@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Sprint1_Tasks.Topic5_String
+namespace Level01_Tasks.Topic5_String
 {
     internal class Topic5
     {

@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Drawing;
 using System.Text;
 
-namespace Sprint1_Tasks.Topic1_C_BasicDeclarations
+namespace Level01_Tasks.Topic1_C_BasicDeclarations
 {
     internal class Topic1
     {

@@ -1,0 +1,16 @@
+D:\CSharplevel01---Tasks-\obj\Debug\net10.0\Level01_Tasks.GeneratedMSBuildEditorConfig.editorconfig
+D:\CSharplevel01---Tasks-\obj\Debug\net10.0\Level01_Tasks.AssemblyInfoInputs.cache
+D:\CSharplevel01---Tasks-\obj\Debug\net10.0\Level01_Tasks.AssemblyInfo.cs
+D:\CSharplevel01---Tasks-\obj\Debug\net10.0\Level01_Tasks.csproj.CoreCompileInputs.cache
+D:\CSharplevel01---Tasks-\obj\Debug\net10.0\Level01_Tasks.sourcelink.json
+D:\CSharplevel01---Tasks-\bin\Debug\net10.0\Level01_Tasks.exe
+D:\CSharplevel01---Tasks-\bin\Debug\net10.0\Level01_Tasks.deps.json
+D:\CSharplevel01---Tasks-\bin\Debug\net10.0\Level01_Tasks.runtimeconfig.json
+D:\CSharplevel01---Tasks-\bin\Debug\net10.0\Level01_Tasks.dll
+D:\CSharplevel01---Tasks-\bin\Debug\net10.0\Level01_Tasks.pdb
+D:\CSharplevel01---Tasks-\obj\Debug\net10.0\Level01_Tasks.dll
+D:\CSharplevel01---Tasks-\obj\Debug\net10.0\refint\Level01_Tasks.dll
+D:\CSharplevel01---Tasks-\obj\Debug\net10.0\Level01_Tasks.pdb
+D:\CSharplevel01---Tasks-\obj\Debug\net10.0\Level01_Tasks.genruntimeconfig.cache
+D:\CSharplevel01---Tasks-\obj\Debug\net10.0\ref\Level01_Tasks.dll
+D:\CSharplevel01---Tasks-\obj\Debug\net10.0\Level01_.76837CD8.Up2Date
