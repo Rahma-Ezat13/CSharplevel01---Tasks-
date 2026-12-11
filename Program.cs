@@ -1,4 +1,4 @@
-﻿namespace Level01_Tasks
+﻿namespace Level01_Sprint1_Tasks
 {
     internal class Program
     {
@@ -18,16 +18,7 @@
                 Console.WriteLine("4 - For Loop");
                 Console.WriteLine("5 - String");
                 Console.WriteLine("\n");
-                Console.WriteLine("Topics Sprint 2 : ");
-                Console.WriteLine("6 - File1 Function ");
-                Console.WriteLine("7 - File2 Exception Handling ");
-                Console.WriteLine("8 - File3 Basic Exercises ");
-                Console.WriteLine("9 - File4 Array");
-
-
-
-
-
+         
             string choice = Console.ReadLine();
 
 
@@ -41,16 +32,7 @@
                 Level01_Tasks.Topic4_For_Loop.Topic4.Run();
             else if (choice == "5")
                 Level01_Tasks.Topic5_String.Topic5.Run();
-            else if (choice == "6")
-                Level01_Tasks.File1_Function_Exercises.File1.Run();
-            else if (choice == "7")
-                Level01_Tasks.File2_Exception_Handling_Exercises.File2.Run();
-            else if (choice == "8")
-                Level01_Tasks.File3_Basic_Exercises.File3.Run();
-            else if (choice == "9")
-                Level01_Tasks.File4_Array_Exercises.File4.Run();
-
-            else
+          else
                 Console.WriteLine("Invalid choice");
 
 
